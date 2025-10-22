@@ -1,0 +1,589 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  background-color: #f9fafb;
+  color: #1f2937;
+  line-height: 1.5;
+}
+
+.container {
+  min-height: 100vh;
+  background-color: #f9fafb;
+  position: relative;
+  padding-bottom: 80px;
+}
+
+.screen {
+  min-height: 100vh;
+  background-color: #f9fafb;
+}
+
+/* Header Styles */
+.header {
+  background-color: #047857;
+  padding: 16px;
+  padding-top: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.backButton {
+  background: none;
+  border: none;
+  margin-right: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  background-color: #000;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 12px;
+}
+
+.headerTitle {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.headerSubtitle {
+  font-size: 12px;
+  color: #d1fae5;
+}
+
+.notificationButton {
+  background: none;
+  border: none;
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.notificationDot {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 8px;
+  height: 8px;
+  background-color: #ef4444;
+  border-radius: 4px;
+}
+
+/* Content Styles */
+.content {
+  padding: 16px;
+  padding-bottom: 80px;
+}
+
+.welcomeText {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 4px;
+}
+
+.dateText {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+/* Battery Card */
+.batteryCard {
+  background-color: #047857;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 16px;
+  color: white;
+}
+
+.batteryLabel {
+  font-size: 14px;
+  color: #d1fae5;
+  margin-bottom: 12px;
+}
+
+.batteryDisplay {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.batteryPercent {
+  font-size: 56px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.batteryBar {
+  height: 12px;
+  background-color: rgba(255,255,255,0.3);
+  border-radius: 6px;
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.batteryBarFill {
+  height: 100%;
+  background-color: #fff;
+  border-radius: 6px;
+  transition: width 0.3s ease;
+}
+
+.batteryFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rangeInfo {
+  display: flex;
+  align-items: center;
+}
+
+.rangeText {
+  font-size: 14px;
+  color: #fff;
+  margin-left: 8px;
+}
+
+.swapButton {
+  background-color: #fff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.swapButtonText {
+  color: #047857;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* Stats Row */
+.statsRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  gap: 8px;
+}
+
+.statCard {
+  flex: 1;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+}
+
+.statIconBlue {
+  width: 48px;
+  height: 48px;
+  background-color: #dbeafe;
+  border-radius: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 12px;
+}
+
+.statIconPurple {
+  width: 48px;
+  height: 48px;
+  background-color: #f3e8ff;
+  border-radius: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 12px;
+}
+
+.statIconGreen {
+  width: 48px;
+  height: 48px;
+  background-color: #dcfce7;
+  border-radius: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 12px;
+}
+
+.statLabel {
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+
+.statValue {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 2px;
+}
+
+.statSubtext {
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+/* Action Buttons */
+.actionRow {
+  display: flex;
+  margin-bottom: 24px;
+  gap: 8px;
+}
+
+.actionButtonPrimary, .actionButtonSecondary {
+  flex: 1;
+  border-radius: 16px;
+  padding: 20px;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+}
+
+.actionButtonPrimary {
+  background-color: #047857;
+}
+
+.actionButtonSecondary {
+  background-color: #fb923c;
+}
+
+.actionButtonPrimaryText, .actionButtonSecondaryText {
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  margin-top: 8px;
+  margin-bottom: 4px;
+}
+
+.actionButtonSubtext {
+  font-size: 12px;
+  color: rgba(255,255,255,0.8);
+}
+
+/* Section Headers */
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.sectionTitle {
+  font-size: 20px;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.viewAllText {
+  font-size: 14px;
+  color: #047857;
+  font-weight: 600;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+/* Swap Items */
+.swapItem {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+}
+
+.swapIcon {
+  width: 48px;
+  height: 48px;
+  background-color: #dcfce7;
+  border-radius: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 12px;
+}
+
+.swapDetails {
+  flex: 1;
+}
+
+.swapLocation {
+  font-size: 16px;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 2px;
+}
+
+.swapAddress {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 2px;
+}
+
+.swapDate {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.swapRight {
+  text-align: right;
+}
+
+.swapCost {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 4px;
+}
+
+.swapDistance {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* Bottom Navigation */
+.bottomNav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  background-color: #fff;
+  border-top: 1px solid #e5e7eb;
+  padding: 8px 0 20px;
+  z-index: 100;
+}
+
+.navItem {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.navText {
+  font-size: 11px;
+  color: #9ca3af;
+  margin-top: 4px;
+}
+
+.navTextActive {
+  color: #047857;
+  font-weight: 600;
+}
+
+/* Modal Styles */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  z-index: 1000;
+}
+
+.modalContent {
+  background-color: #fff;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  padding: 24px;
+  max-height: 90vh;
+  overflow-y: auto;
+  width: 100%;
+  max-width: 500px;
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.modalTitle {
+  font-size: 22px;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.modalSectionTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 12px;
+}
+
+/* Amount Grid */
+.amountGrid {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+  gap: 8px;
+}
+
+.amountButton {
+  width: calc(25% - 6px);
+  background-color: #f3f4f6;
+  padding: 16px 0;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.amountButtonActive {
+  background-color: #dcfce7;
+  border: 2px solid #047857;
+}
+
+.amountText {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.amountTextActive {
+  color: #047857;
+}
+
+.customAmountInput {
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 14px;
+  color: #1f2937;
+  margin-bottom: 24px;
+  width: 100%;
+}
+
+/* Payment Options */
+.paymentOption {
+  display: flex;
+  align-items: center;
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+}
+
+.paymentOptionActive {
+  background-color: #dcfce7;
+  border-color: #047857;
+}
+
+.paymentOptionText {
+  flex: 1;
+  font-size: 16px;
+  color: #1f2937;
+  margin-left: 12px;
+}
+
+.modalButton {
+  background-color: #047857;
+  padding: 16px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 24px;
+}
+
+.modalButtonText {
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  text-align: center;
+}
+
+/* Button hover effects */
+button {
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* Input focus states */
+input:focus {
+  outline: none;
+  border-color: #047857;
+  box-shadow: 0 0 0 3px rgba(4, 120, 87, 0.1);
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+  .container {
+    max-width: 400px;
+    margin: 0 auto;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    min-height: 100vh;
+  }
+  
+  .modalOverlay {
+    align-items: center;
+  }
+  
+  .modalContent {
+    border-radius: 24px;
+    max-height: 80vh;
+  }
+}
+
+/* Lucide Icons base styles */
+.lucide {
+  width: 1em;
+  height: 1em;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
